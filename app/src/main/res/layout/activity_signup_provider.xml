@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F9FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="25dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Provider Registration"
+            android:textColor="#006684"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Join the doit team"
+            android:textColor="#757575"
+            android:layout_marginBottom="30dp"/>
+
+        <EditText
+            android:id="@+id/et_provider_name"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Full Name"
+            android:padding="12dp"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="15dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="15dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+92 "
+                android:textStyle="bold"
+                android:textColor="#000"
+                android:paddingStart="12dp"/>
+            <EditText
+                android:id="@+id/et_provider_phone"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="3001234567"
+                android:inputType="phone" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/et_provider_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="55dp"
+            android:hint="Shop/Office Address"
+            android:padding="12dp"
+            android:inputType="textPostalAddress"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Service Type"
+            android:layout_marginBottom="5dp"/>
+
+        <Spinner
+            android:id="@+id/spinner_services"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Available Timings"
+            android:layout_marginBottom="5dp"/>
+
+        <EditText
+            android:id="@+id/et_provider_timings"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="e.g. Mon-Sat, 10:00 AM to 08:00 PM"
+            android:padding="12dp"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btn_provider_signup"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Register as Provider"
+            android:backgroundTint="#006684"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tv_back_to_login"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:text="Already have an account? Login"
+            android:textColor="#006684"
+            android:textStyle="bold"
+            android:padding="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

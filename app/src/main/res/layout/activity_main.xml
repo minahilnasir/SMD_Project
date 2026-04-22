@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F9FC">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#006684"
+        app:elevation="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/rounded_search_bg"
+                android:hint="Search"
+                android:paddingHorizontal="16dp"
+                android:drawableStart="@android:drawable/ic_menu_search"
+                android:drawablePadding="10dp"
+                android:textColorHint="#999999" />
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp">
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="16dp">
+                    <ImageView
+                        android:layout_width="140dp"
+                        android:layout_height="match_parent"
+                        android:src="@android:drawable/ic_menu_gallery"
+                        android:scaleType="centerCrop"
+                        android:background="#EEEEEE"/>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:orientation="vertical"
+                        android:gravity="end">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="AC Repairing"
+                            android:textColor="#006684"
+                            android:textStyle="bold"
+                            android:textSize="18sp"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="at home service"
+                            android:textColor="#666666"
+                            android:textSize="12sp"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="50% off"
+                            android:textColor="#D32F2F"
+                            android:textSize="22sp"
+                            android:textStyle="bold"
+                            android:layout_marginTop="4dp"/>
+                        <Button
+                            android:layout_width="wrap_content"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="8dp"
+                            android:text="Book now"
+                            android:backgroundTint="#FFFFFF"
+                            android:textColor="#006684"
+                            app:strokeColor="#006684"
+                            app:strokeWidth="1dp"
+                            app:cornerRadius="8dp"
+                            style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+                    </LinearLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Services"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#333333"/>
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:layout_marginTop="12dp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/card_electrician"
+                    android:layout_width="0dp" android:layout_columnWeight="1" android:layout_margin="6dp" app:cardCornerRadius="12dp">
+                    <LinearLayout android:padding="16dp" android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="35dp" android:layout_height="35dp" android:src="@android:drawable/ic_menu_preferences" app:tint="#FFA000"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Electrician" android:textSize="11sp" android:layout_marginTop="8dp" android:textColor="#006684"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/card_carpenter"
+                    android:layout_width="0dp" android:layout_columnWeight="1" android:layout_margin="6dp" app:cardCornerRadius="12dp">
+                    <LinearLayout android:padding="16dp" android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="35dp" android:layout_height="35dp" android:src="@android:drawable/ic_menu_edit" app:tint="#8D6E63"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Carpentar" android:textSize="11sp" android:layout_marginTop="8dp" android:textColor="#006684"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/card_painting"
+                    android:layout_width="0dp" android:layout_columnWeight="1" android:layout_margin="6dp" app:cardCornerRadius="12dp">
+                    <LinearLayout android:padding="16dp" android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="35dp" android:layout_height="35dp" android:src="@android:drawable/ic_menu_gallery" app:tint="#1E88E5"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Painting" android:textSize="11sp" android:layout_marginTop="8dp" android:textColor="#006684"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/card_cleaning"
+                    android:layout_width="0dp" android:layout_columnWeight="1" android:layout_margin="6dp" app:cardCornerRadius="12dp">
+                    <LinearLayout android:padding="16dp" android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="35dp" android:layout_height="35dp" android:src="@android:drawable/ic_menu_delete" app:tint="#F06292"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cleaning" android:textSize="11sp" android:layout_marginTop="8dp" android:textColor="#006684"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/card_plumber"
+                    android:layout_width="0dp" android:layout_columnWeight="1" android:layout_margin="6dp" app:cardCornerRadius="12dp">
+                    <LinearLayout android:padding="16dp" android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="35dp" android:layout_height="35dp" android:src="@android:drawable/ic_menu_manage" app:tint="#43A047"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Plumber" android:textSize="11sp" android:layout_marginTop="8dp" android:textColor="#006684"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/card_more"
+                    android:layout_width="0dp" android:layout_columnWeight="1" android:layout_margin="6dp" app:cardCornerRadius="12dp">
+                    <LinearLayout android:padding="16dp" android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@android:drawable/ic_input_add" app:tint="#006684"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="More" android:textSize="11sp" android:layout_marginTop="8dp" android:textColor="#006684"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </GridLayout>
+
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Best offer" android:textSize="18sp" android:textStyle="bold"/>
+                <TextView
+                    android:id="@+id/tv_see_all"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="See all"
+                    android:textColor="#006684"
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true"/>
+            </RelativeLayout>
+
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:scrollbars="none">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <androidx.cardview.widget.CardView android:layout_width="220dp" android:layout_height="130dp" android:layout_marginEnd="12dp" app:cardCornerRadius="12dp">
+                        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@android:drawable/ic_menu_gallery" android:scaleType="centerCrop" android:background="#E0E0E0"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="40% off" android:background="#006684" android:textColor="#FFFFFF" android:padding="6dp" android:layout_gravity="end"/>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <View android:layout_width="match_parent" android:layout_height="100dp"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_gravity="bottom"
+        android:background="#FFFFFF"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="#006684"
+        app:itemTextColor="#006684"
+        app:labelVisibilityMode="labeled"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/services_main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F9FC">
+
+    <RelativeLayout
+        android:id="@+id/services_header"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:background="#006684"
+        android:paddingHorizontal="16dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_centerVertical="true"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="All Services"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <GridLayout
+        android:id="@+id/services_grid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:columnCount="2"
+        android:rowCount="4"
+        android:padding="6dp"
+        android:alignmentMode="alignMargins"
+        app:layout_constraintTop_toBottomOf="@id/services_header"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation">
+
+        <FrameLayout android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_width="0dp" android:layout_height="0dp">
+            <include layout="@layout/item_service_card" android:id="@+id/serv_plumber" />
+        </FrameLayout>
+        <FrameLayout android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_width="0dp" android:layout_height="0dp">
+            <include layout="@layout/item_service_card" android:id="@+id/serv_ac" />
+        </FrameLayout>
+
+        <FrameLayout android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_width="0dp" android:layout_height="0dp">
+            <include layout="@layout/item_service_card" android:id="@+id/serv_cleaning" />
+        </FrameLayout>
+        <FrameLayout android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_width="0dp" android:layout_height="0dp">
+            <include layout="@layout/item_service_card" android:id="@+id/serv_electrician" />
+        </FrameLayout>
+
+        <FrameLayout android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_width="0dp" android:layout_height="0dp">
+            <include layout="@layout/item_service_card" android:id="@+id/serv_painting" />
+        </FrameLayout>
+        <FrameLayout android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_width="0dp" android:layout_height="0dp">
+            <include layout="@layout/item_service_card" android:id="@+id/serv_laundry" />
+        </FrameLayout>
+
+        <FrameLayout android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_width="0dp" android:layout_height="0dp">
+            <include layout="@layout/item_service_card" android:id="@+id/serv_mechanic" />
+        </FrameLayout>
+        <FrameLayout android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_width="0dp" android:layout_height="0dp">
+            <include layout="@layout/item_service_card" android:id="@+id/serv_gardening" />
+        </FrameLayout>
+
+    </GridLayout>
+
+    <LinearLayout
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#FFFFFF"
+        android:elevation="8dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent">
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
